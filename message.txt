@@ -1,2 +1,2 @@
 Welcome to INT331 DevOp Lab
- Status: initial version
+ Status: initial versionMessage from feature branch
